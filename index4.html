@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shashank SP | Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+  text-align: center;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* PROFILE IMAGE STYLING */
+.profile {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #38bdf8;
+  box-shadow: 0 0 30px #38bdf8;
+  margin-bottom: 20px;
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* TEXT STYLING */
+h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+h1 span {
+  color: #38bdf8;
+}
+
+p {
+  color: #94a3b8;
+  margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.buttons a {
+  text-decoration: none;
+}
+
+button {
+  padding: 10px 25px;
+  margin: 5px;
+  border: none;
+  border-radius: 25px;
+  background: #38bdf8;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: white;
+}
+
+/* PROJECT SECTION */
+.section {
+  padding: 60px 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 300px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #38bdf8;
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SHASHANK SP | Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #020617;
+  color: white;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* CURSOR */
+.cursor {
+  position: fixed;
+  width: 20px;
+  height: 20px;
+  background: #38bdf8;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 9999;
+  transform: translate(-50%, -50%);
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  position: sticky;
+  top: 0;
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 100px 60px;
+  align-items: center;
+  min-height: 80vh;
+}
+
+.hero h1 span {
+  color: #38bdf8;
+}
+
+.typing {
+  color: #38bdf8;
+  font-weight: bold;
+  min-height: 1.2em;
+}
+
+/* PROFILE IMAGE - UPDATED STYLING */
+.image-container {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 0 40px #38bdf8;
+  animation: float 4s ease-in-out infinite;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-container::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #38bdf8, transparent);
+  z-index: -1;
+  animation: rotate 6s linear infinite;
+}
+
+@keyframes rotate {
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0px); }
+}
+
+/* GLASS EFFECT */
+.glass {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  margin: 40px;
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 25px #38bdf8;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #38bdf8, #0ea5e9);
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  filter: brightness(1.2);
+}
+
+/* FORM */
+input, textarea {
+  display: block;
+  margin: 10px auto;
+  padding: 12px;
+  width: 90%;
+  max-width: 300px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255,255,255,0.1);
+  color: white;
+}
+
+/* ANIMATION */
+.hidden {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: 1s all ease-out;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<div class="cursor"></div>
+
+<nav>
+  <h2>SHASHANK SP</h2>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div>
+    <h1>Hi, I'm <span>Shashank SP</span></h1>
+    <p class="typing"></p>
+
+    <button onclick="speak()">🎤 Voice</button>
+    <a href="resume.pdf" download><button>Download Resume</button></a>
+  </div>
+
+  <div class="image-container">
+    <img src="1776492964161.jpg" 
+         alt="Shashank SP"
+         onerror="this.src='https://via.placeholder.com/300?text=Profile+Image'">
+  </div>
+</section>
+
+<section id="about" class="glass hidden">
+  <h2>About Me</h2>
+  <p>I am Shashank SP, building modern and premium web experiences with a focus on UI/UX and interactivity.</p>
+</section>
+
+<section id="projects" class="glass hidden">
+  <h2>Projects</h2>
+
+  <div class="projects">
+    <div class="card">
+      <h3>Travel Website</h3>
+      <p>Tour booking platform with real-time availability check.</p>
+    </div>
+
+    <div class="card">
+      <h3>Portfolio</h3>
+      <p>Personal website using advanced CSS and JavaScript animations.</p>
+    </div>
+  </div>
+</section>
+
+<section class="glass hidden">
+  <h2>Ask Me 🤖</h2>
+  <input id="userInput" placeholder="Ask about skills...">
+  <button onclick="askAI()">Ask</button>
+  <p id="response" style="margin-top: 15px; color: #38bdf8;"></p>
+</section>
+
+<section id="contact" class="glass hidden">
+  <h2>Contact</h2>
+  <form action="https://formspree.io/f/yourID" method="POST">
+    <input name="name" placeholder="Name" required>
+    <input name="email" type="email" placeholder="Email" required>
+    <textarea name="message" placeholder="Message" rows="4" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<script>
+// Typing Effect
+const text = "Web Developer | Creative Thinker | Tech Enthusiast";
+let i = 0;
+function type() {
+  if (i < text.length) {
+    document.querySelector(".typing").innerHTML += text.charAt(i);
+    i++;
+    setTimeout(type, 50);
+  }
+}
+window.onload = type;
+
+// Voice Command
+function speak() {
+  const recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
+  recognition.onresult = e => {
+    let transcript = e.results[0][0].transcript.toLowerCase();
+    if (transcript.includes("about")) {
+        document.getElementById('about').scrollIntoView();
+    } else if (transcript.includes("projects")) {
+        document.getElementById('projects').scrollIntoView();
+    } else {
+        alert("I heard: " + transcript + ". Try saying 'About' or 'Projects'");
+    }
+  };
+  recognition.start();
+}
+
+// Chatbot Logic
+function askAI() {
+  let input = document.getElementById("userInput").value.toLowerCase();
+  let reply = "";
+  if(input.includes("skills")) reply = "I am proficient in HTML, CSS, JavaScript, and Modern Web Design.";
+  else if(input.includes("hello") || input.includes("hi")) reply = "Hello! How can I help you today?";
+  else reply = "Feel free to ask about my skills or my projects!";
+  
+  document.getElementById("response").innerText = reply;
+}
+
+// Custom Cursor
+document.addEventListener("mousemove", e => {
+  const cursor = document.querySelector(".cursor");
+  cursor.style.left = e.clientX + "px";
+  cursor.style.top = e.clientY + "px";
+});
+
+// Scroll Reveal Animation
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add("show");
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll(".hidden").forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
